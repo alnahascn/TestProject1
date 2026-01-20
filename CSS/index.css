@@ -2,3 +2,13 @@ body {
   margin: 0;
   padding: 0;
 }
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.container .list-item {
+  height: 100%;
+}
+.container .list-item.javascript {
+  background: yellow;
+}
