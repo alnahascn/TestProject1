@@ -13,3 +13,6 @@ body {
 .container .list-item.javascript {
   background: yellow;
 }
+.container .list-item.git {
+  background: blue;
+}
