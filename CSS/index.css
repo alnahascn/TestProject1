@@ -14,5 +14,9 @@ body {
   background: yellow;
 }
 .container .list-item.git {
-  background: blue;
+  background: rgb(255, 68, 0);
+}
+}
+.container .list-item.react {
+  background: lightblue;
 }
